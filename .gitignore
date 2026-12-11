@@ -1,0 +1,19 @@
+# Firmware images and archives (never commit large binaries)
+*.img
+*.bin
+*.mbn
+*.elf
+*.zip
+*.tgz
+*.tar
+*.tar.gz
+*.7z
+images/
+
+# Bundled platform-tools
+platform-tools/
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
